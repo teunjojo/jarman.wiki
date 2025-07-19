@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](/)
   - [How to use jarman](How-to-use-jarman)
     - [Usage](Usage)
     - [Registering a JAR file](Registering-a-JAR-file)
