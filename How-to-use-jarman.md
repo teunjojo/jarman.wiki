@@ -1,3 +1,3 @@
-- [Usage](Usage)
+- [Basic Usage](Usage)
 - [Registering a JAR file](Registering-a-JAR-file)
 - [Updating a JAR file](Updating-a-JAR-file)
