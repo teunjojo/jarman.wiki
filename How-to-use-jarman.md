@@ -1,3 +1,4 @@
 - [Basic Usage](Usage)
+- [Adding a JAR to jarman](Adding-a-JAR-to-jarman)
 - [Registering a JAR file](Registering-a-JAR-file)
 - [Updating a JAR file](Updating-a-JAR-file)
